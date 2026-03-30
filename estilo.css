@@ -1,0 +1,92 @@
+.flex-item {
+    width: 100px;
+    height: 100px;
+    border-radius: 4px;
+    display: flex;
+}
+
+.base {
+    margin-bottom: 15px;
+    background-color: #d0d3d4;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: row;
+
+}
+
+.box1 {
+    background-color: #63b1bc;
+}
+
+.box2 {
+    background-color: #1f2a44;
+}
+
+.box3 {
+    background-color: #ed145b;
+}
+
+.box4 {
+    background-color: #efb661;
+}
+
+h1 {
+    width: fit-content;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Atividade A */
+.container1 {
+    justify-content: flex-start; 
+}
+.container2 {
+    justify-content: flex-end;   
+}
+.container3 {
+   justify-content: center;
+}
+.container4 {
+    justify-content: space-between;
+}
+.container5 {
+    justify-content: space-around;
+}
+.container6 {
+    justify-content: space-evenly;
+}
+
+/* Atividade B */
+.containerB {
+    flex-direction: column;
+}
+
+.containerB>.box1 {
+    order:4;
+}
+
+.containerB>.box2 {
+    order:3;
+}
+
+.containerB>.box3 {
+    order:2;
+}
+
+.containerB>.box4 {
+    order:1;
+}
+
+/* Atividade Desafio */
+.container-desafio>.box1 {
+    order: 4;
+}
+.container-desafio>.box2 {
+    order: 3;
+}
+.container-desafio>.box3 {
+    order: 2;
+}
+.container-desafio>.box4 {
+    order: 1;
+}
